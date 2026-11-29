@@ -6,7 +6,15 @@
 <description>Tools and libraries by @winebarrel, @ridgepole, and @quetarohq.</description>
 <language>en</language>
 <atom:link href="https://winebarrel.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 18:01:41 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:01:55 GMT</lastBuildDate>
+<item>
+  <title>Konohen</title>
+  <link>https://github.com/winebarrel/Konohen</link>
+  <guid isPermaLink="true">https://github.com/winebarrel/Konohen</guid>
+  <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+  <description>iOS app that shows nearby Wikipedia articles on a map. Long-press anywhere to see what's around.</description>
+  <category>macOS / iOS</category>
+</item>
 <item>
   <title>rego-book</title>
   <link>https://github.com/winebarrel/rego-book</link>
@@ -398,14 +406,6 @@
   <pubDate>Sun, 22 Mar 2026 00:00:00 GMT</pubDate>
   <description>Pure Ruby unified diff library. No external dependencies, no shelling out to diff.</description>
   <category>Ruby gem</category>
-</item>
-<item>
-  <title>SimpleResize</title>
-  <link>https://github.com/winebarrel/SimpleResize</link>
-  <guid isPermaLink="true">https://github.com/winebarrel/SimpleResize</guid>
-  <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
-  <description>iOS向けのシンプルな画像リサイズアプリです。</description>
-  <category>macOS / iOS</category>
 </item>
 </channel>
 </rss>

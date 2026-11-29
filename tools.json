@@ -1644,7 +1644,7 @@
     ],
     "description": "hazel is a declarative schema management tool for SQLite with a Terraform-like plan/apply workflow.",
     "stars": 5,
-    "updated": "2026-11-27",
+    "updated": "2026-11-29",
     "created": "2026-11-14",
     "archived": false,
     "pinned": false
@@ -2500,7 +2500,7 @@
     ],
     "description": "VS Code Extension that reopens the specified folder or parent folder.",
     "stars": 1,
-    "updated": "2026-11-22",
+    "updated": "2026-11-29",
     "created": "2023-03-18",
     "archived": false,
     "pinned": false
@@ -5078,7 +5078,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
@@ -5096,7 +5096,7 @@
     ],
     "description": "OPA のポリシー言語 Rego と Conftest の入門書（Web / PDF / EPUB）",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "created": "2026-11-27",
     "archived": false,
     "pinned": false
@@ -5256,6 +5256,23 @@
     "stars": 0,
     "updated": "2026-10-22",
     "created": "2026-07-10",
+    "archived": false,
+    "pinned": false
+  },
+  {
+    "name": "Konohen",
+    "url": "https://github.com/winebarrel/Konohen",
+    "categories": [
+      "macOS / iOS"
+    ],
+    "language": "Swift",
+    "languages": [
+      "Swift"
+    ],
+    "description": "iOS app that shows nearby Wikipedia articles on a map. Long-press anywhere to see what's around.",
+    "stars": 0,
+    "updated": "2026-11-29",
+    "created": "2026-11-29",
     "archived": false,
     "pinned": false
   },
