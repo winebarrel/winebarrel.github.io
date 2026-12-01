@@ -420,7 +420,7 @@
     ],
     "description": "A tool to get temporary credentials from AWS SSO.",
     "stars": 3,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2022-05-29",
     "archived": false,
     "pinned": false
@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -491,7 +491,7 @@
     ],
     "description": "Retrieves a list of all email addresses that are on the suppression list for Amazon SES.",
     "stars": 2,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2024-01-05",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -687,7 +687,7 @@
     ],
     "description": "Get a web identity token (JWT) from AWS STS GetWebIdentityToken",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2026-08-03",
     "archived": false,
     "pinned": false
@@ -723,7 +723,7 @@
     ],
     "description": "Sign in to AWS IAM Identity Center from a machine with no browser, using the OAuth 2.0 device authorization grant",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2026-09-08",
     "archived": false,
     "pinned": false
@@ -759,7 +759,7 @@
     ],
     "description": "def2env is a tool that extracts environment variables from ECS task definitions and executes commands.",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2025-07-17",
     "archived": false,
     "pinned": false
@@ -881,7 +881,7 @@
     ],
     "description": "rdslog is a tool to download RDS logs using the DownloadCompleteDBLogFile API.",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2025-04-14",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -989,7 +989,7 @@
     ],
     "description": "Run a command against a different AWS IAM Identity Center permission set, without editing ~/.aws/config",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2026-09-01",
     "archived": false,
     "pinned": false
@@ -1042,7 +1042,7 @@
     ],
     "description": "Share a terminal session with an AI agent over MCP: ssh logins, serial consoles and more",
     "stars": 1,
-    "updated": "2026-11-09",
+    "updated": "2026-11-30",
     "created": "2026-09-26",
     "archived": false,
     "pinned": false
@@ -2874,7 +2874,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1119,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -2981,7 +2981,7 @@
     ],
     "description": "qube is a DB load testing tool.",
     "stars": 11,
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "created": "2023-10-29",
     "archived": false,
     "pinned": true
@@ -3053,7 +3053,7 @@
     ],
     "description": "qrev is a SQL execution history management tool.",
     "stars": 8,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2025-10-11",
     "archived": false,
     "pinned": false
@@ -3444,7 +3444,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 68,
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3534,7 +3534,7 @@
     ],
     "description": "VSCode client for the pgls PostgreSQL language server.",
     "stars": 0,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "created": "2026-05-05",
     "archived": false,
     "pinned": false
@@ -3812,7 +3812,7 @@
     ],
     "description": "It is Ruby code matcher.",
     "stars": 3,
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "created": "2017-12-13",
     "archived": false,
     "pinned": false
@@ -4362,7 +4362,7 @@
     ],
     "description": "Pure Ruby unified diff library. No external dependencies, no shelling out to diff.",
     "stars": 0,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "created": "2026-03-22",
     "archived": false,
     "pinned": false
@@ -4664,7 +4664,7 @@
     ],
     "description": "It is a provider to get the amount of memory for each instance class of RDS.",
     "stars": 1,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2022-07-16",
     "archived": false,
     "pinned": false
@@ -4772,7 +4772,7 @@
     ],
     "description": "Terraform provider for AWS Lambda function concurrency configuration.",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2025-04-05",
     "archived": false,
     "pinned": false
@@ -4808,7 +4808,7 @@
     ],
     "description": "Terraform provider for managing PostgreSQL role/database configuration parameters (ALTER ROLE/DATABASE ... SET), e.g. per-role pgaudit.",
     "stars": 0,
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "created": "2026-08-14",
     "archived": false,
     "pinned": false
@@ -5078,7 +5078,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
@@ -5271,7 +5271,7 @@
     ],
     "description": "iOS app that shows nearby Wikipedia articles on a map. Long-press anywhere to see what's around.",
     "stars": 0,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "created": "2026-11-29",
     "archived": false,
     "pinned": false
