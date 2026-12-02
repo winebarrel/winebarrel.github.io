@@ -6,7 +6,15 @@
 <description>Tools and libraries by @winebarrel, @ridgepole, and @quetarohq.</description>
 <language>en</language>
 <atom:link href="https://winebarrel.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 18:02:25 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 15:40:10 GMT</lastBuildDate>
+<item>
+  <title>CursorOption</title>
+  <link>https://github.com/winebarrel/CursorOption</link>
+  <guid isPermaLink="true">https://github.com/winebarrel/CursorOption</guid>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  <description>macOS toy that trails glowing orbs behind your mouse cursor, shooter-style, firing shots, lasers, and missiles</description>
+  <category>macOS / iOS</category>
+</item>
 <item>
   <title>Konohen</title>
   <link>https://github.com/winebarrel/Konohen</link>
@@ -398,14 +406,6 @@
   <pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
   <description>psqlfmt is a PostgreSQL SQL formatter.</description>
   <category>PostgreSQL</category>
-</item>
-<item>
-  <title>udiff</title>
-  <link>https://github.com/winebarrel/udiff</link>
-  <guid isPermaLink="true">https://github.com/winebarrel/udiff</guid>
-  <pubDate>Sun, 22 Mar 2026 00:00:00 GMT</pubDate>
-  <description>Pure Ruby unified diff library. No external dependencies, no shelling out to diff.</description>
-  <category>Ruby gem</category>
 </item>
 </channel>
 </rss>
