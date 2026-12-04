@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-02",
+    "updated": "2026-12-04",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -4362,7 +4362,7 @@
     ],
     "description": "Pure Ruby unified diff library. No external dependencies, no shelling out to diff.",
     "stars": 0,
-    "updated": "2026-11-30",
+    "updated": "2026-12-04",
     "created": "2026-03-22",
     "archived": false,
     "pinned": false
@@ -5078,7 +5078,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
