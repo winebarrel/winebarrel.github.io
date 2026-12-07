@@ -47,7 +47,7 @@
     ],
     "description": "Faraday middleware for AWS Signature Version 4 using aws-sigv4.",
     "stars": 41,
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "created": "2017-09-11",
     "archived": false,
     "pinned": false
@@ -224,7 +224,7 @@
     ],
     "description": "A tool that retrieves AWS Secrets Manager secret values, sets them to environment variables, and executes commands.",
     "stars": 6,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2024-07-04",
     "archived": false,
     "pinned": false
@@ -509,7 +509,7 @@
     ],
     "description": "sqsf is a tool to receive AWS SQS messages like `tail -f`.",
     "stars": 2,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2022-09-19",
     "archived": false,
     "pinned": false
@@ -1909,7 +1909,7 @@
     ],
     "description": "A chrome extension that adds a link to an issue to the title of GitHub Actions.",
     "stars": 2,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2023-03-11",
     "archived": false,
     "pinned": false
@@ -1944,7 +1944,7 @@
     ],
     "description": "Hide comment checkbox for \"Finish your review\" on GitHub.",
     "stars": 1,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2024-02-11",
     "archived": false,
     "pinned": false
@@ -2856,7 +2856,7 @@
     ],
     "description": "A multi-org proxy for the Datadog MCP server: mirrors every Datadog MCP tool and adds an org argument so a single client connection can target multiple Datadog organizations.",
     "stars": 0,
-    "updated": "2026-11-24",
+    "updated": "2026-12-07",
     "created": "2026-07-11",
     "archived": false,
     "pinned": false
@@ -2892,7 +2892,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1119,
-    "updated": "2026-12-01",
+    "updated": "2026-12-07",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -3178,7 +3178,7 @@
     ],
     "description": "PING utility for databases (MySQL/PostgreSQL)",
     "stars": 2,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2024-11-18",
     "archived": false,
     "pinned": false
@@ -3955,7 +3955,7 @@
     ],
     "description": "Inspect Hash object as modern format.",
     "stars": 1,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2016-04-09",
     "archived": false,
     "pinned": false
@@ -4520,7 +4520,7 @@
     ],
     "description": "Terraform provider for Redash.",
     "stars": 11,
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "created": "2023-04-25",
     "archived": false,
     "pinned": false
@@ -4538,7 +4538,7 @@
     ],
     "description": "Terraform provider creating zip file for AWS Lambda.",
     "stars": 10,
-    "updated": "2026-11-22",
+    "updated": "2026-12-07",
     "created": "2024-02-03",
     "archived": false,
     "pinned": false
@@ -4610,7 +4610,7 @@
     ],
     "description": "Terraform functions that build AWS ARNs, one per AWS resource type",
     "stars": 1,
-    "updated": "2026-11-30",
+    "updated": "2026-12-07",
     "created": "2026-09-21",
     "archived": false,
     "pinned": false
@@ -5096,7 +5096,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
