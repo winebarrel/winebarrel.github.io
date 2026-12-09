@@ -65,7 +65,7 @@
     ],
     "description": "Cron expression parser for Amazon EventBridge.",
     "stars": 40,
-    "updated": "2026-11-17",
+    "updated": "2026-12-08",
     "created": "2022-10-16",
     "archived": false,
     "pinned": true
@@ -313,7 +313,7 @@
     ],
     "description": "rdsauth is a tool to generate an auth token used to connect to a db with IAM credentials.",
     "stars": 4,
-    "updated": "2026-12-02",
+    "updated": "2026-12-09",
     "created": "2024-12-04",
     "archived": false,
     "pinned": false
@@ -420,7 +420,7 @@
     ],
     "description": "A tool to get temporary credentials from AWS SSO.",
     "stars": 3,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2022-05-29",
     "archived": false,
     "pinned": false
@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -491,7 +491,7 @@
     ],
     "description": "Retrieves a list of all email addresses that are on the suppression list for Amazon SES.",
     "stars": 2,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2024-01-05",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -759,7 +759,7 @@
     ],
     "description": "def2env is a tool that extracts environment variables from ECS task definitions and executes commands.",
     "stars": 0,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2025-07-17",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -1322,8 +1322,25 @@
     ],
     "description": "CLI to get airtable records.",
     "stars": 1,
-    "updated": "2026-11-11",
+    "updated": "2026-12-09",
     "created": "2023-08-18",
+    "archived": false,
+    "pinned": false
+  },
+  {
+    "name": "goish",
+    "url": "https://github.com/winebarrel/goish",
+    "categories": [
+      "CLI"
+    ],
+    "language": "Go",
+    "languages": [
+      "Go"
+    ],
+    "description": "ish binary-to-text encoder/decoder (sjis/jis7/jis8) in Go, usable as a CLI and a library",
+    "stars": 0,
+    "updated": "2026-12-09",
+    "created": "2026-12-09",
     "archived": false,
     "pinned": false
   },
@@ -1502,6 +1519,24 @@
     "stars": 0,
     "updated": "2022-06-05",
     "created": "2011-01-13",
+    "archived": false,
+    "pinned": false
+  },
+  {
+    "name": "golzh",
+    "url": "https://github.com/winebarrel/golzh",
+    "categories": [
+      "Compression"
+    ],
+    "language": "Go",
+    "languages": [
+      "Go",
+      "Makefile"
+    ],
+    "description": "A pure Go library and CLI for LHA (.lzh) archives: read and write, with -lh5-/-lh6-/-lh7- compression.",
+    "stars": 0,
+    "updated": "2026-12-09",
+    "created": "2026-12-09",
     "archived": false,
     "pinned": false
   },
@@ -1768,7 +1803,7 @@
     ],
     "description": "Wrapper command for docker-credential-ecr-login to add environment variables.",
     "stars": 0,
-    "updated": "2026-11-11",
+    "updated": "2026-12-09",
     "created": "2023-03-04",
     "archived": false,
     "pinned": false
@@ -2784,7 +2819,7 @@
     ],
     "description": "A tool that shows a breakdown of Datadog costs in a table.",
     "stars": 13,
-    "updated": "2026-11-10",
+    "updated": "2026-12-08",
     "created": "2023-06-03",
     "archived": false,
     "pinned": false
@@ -2838,7 +2873,7 @@
     ],
     "description": "A tool that shows a breakdown of Datadog usages in a table.",
     "stars": 1,
-    "updated": "2026-11-16",
+    "updated": "2026-12-09",
     "created": "2023-12-19",
     "archived": false,
     "pinned": false
@@ -2891,7 +2926,7 @@
       "PLpgSQL"
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
-    "stars": 1119,
+    "stars": 1120,
     "updated": "2026-12-07",
     "created": "2014-05-04",
     "archived": false,
@@ -3426,7 +3461,7 @@
     ],
     "description": "Cloudflare Workers app that turns Amazon product URLs into OGP-friendly links for X (Twitter) cards",
     "stars": 0,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -3462,7 +3497,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -4380,7 +4415,7 @@
     ],
     "description": "Pure Ruby unified diff library. No external dependencies, no shelling out to diff.",
     "stars": 0,
-    "updated": "2026-12-06",
+    "updated": "2026-12-09",
     "created": "2026-03-22",
     "archived": false,
     "pinned": false
@@ -4520,7 +4555,7 @@
     ],
     "description": "Terraform provider for Redash.",
     "stars": 11,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2023-04-25",
     "archived": false,
     "pinned": false
@@ -4664,7 +4699,7 @@
     ],
     "description": "Terraform provider for 1Password CLI.",
     "stars": 1,
-    "updated": "2026-11-18",
+    "updated": "2026-12-08",
     "created": "2023-08-20",
     "archived": false,
     "pinned": false
@@ -4682,7 +4717,7 @@
     ],
     "description": "It is a provider to get the amount of memory for each instance class of RDS.",
     "stars": 1,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2022-07-16",
     "archived": false,
     "pinned": false
@@ -4790,7 +4825,7 @@
     ],
     "description": "Terraform provider for AWS Lambda function concurrency configuration.",
     "stars": 0,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "created": "2025-04-05",
     "archived": false,
     "pinned": false
@@ -4826,7 +4861,7 @@
     ],
     "description": "Terraform provider for managing PostgreSQL role/database configuration parameters (ALTER ROLE/DATABASE ... SET), e.g. per-role pgaudit.",
     "stars": 0,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "created": "2026-08-14",
     "archived": false,
     "pinned": false
@@ -5084,6 +5119,24 @@
     "pinned": false
   },
   {
+    "name": "fmdsp-web",
+    "url": "https://github.com/winebarrel/fmdsp-web",
+    "categories": [
+      "Web / Browser"
+    ],
+    "language": "C",
+    "languages": [
+      "C",
+      "JavaScript"
+    ],
+    "description": "PC-98 PMD/FMP music player with an FMDSP-style display in the browser. A WebAssembly port of 98fmplayer on Cloudflare Workers.",
+    "stars": 0,
+    "updated": "2026-12-09",
+    "created": "2026-12-09",
+    "archived": false,
+    "pinned": false
+  },
+  {
     "name": "gemcard",
     "url": "https://github.com/winebarrel/gemcard",
     "categories": [
@@ -5096,7 +5149,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
