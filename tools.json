@@ -420,7 +420,7 @@
     ],
     "description": "A tool to get temporary credentials from AWS SSO.",
     "stars": 3,
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "created": "2022-05-29",
     "archived": false,
     "pinned": false
@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -491,7 +491,7 @@
     ],
     "description": "Retrieves a list of all email addresses that are on the suppression list for Amazon SES.",
     "stars": 2,
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "created": "2024-01-05",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -687,7 +687,7 @@
     ],
     "description": "Get a web identity token (JWT) from AWS STS GetWebIdentityToken",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "created": "2026-08-03",
     "archived": false,
     "pinned": false
@@ -759,7 +759,7 @@
     ],
     "description": "def2env is a tool that extracts environment variables from ECS task definitions and executes commands.",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "created": "2025-07-17",
     "archived": false,
     "pinned": false
@@ -881,7 +881,7 @@
     ],
     "description": "rdslog is a tool to download RDS logs using the DownloadCompleteDBLogFile API.",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "created": "2025-04-14",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -989,7 +989,7 @@
     ],
     "description": "Run a command against a different AWS IAM Identity Center permission set, without editing ~/.aws/config",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "created": "2026-09-01",
     "archived": false,
     "pinned": false
@@ -1114,7 +1114,7 @@
     ],
     "description": "Simple HTTP proxy with Google Oauth2 access token verification.",
     "stars": 0,
-    "updated": "2026-11-25",
+    "updated": "2026-12-11",
     "created": "2025-08-31",
     "archived": false,
     "pinned": false
@@ -1679,7 +1679,7 @@
     ],
     "description": "hazel is a declarative schema management tool for SQLite with a Terraform-like plan/apply workflow.",
     "stars": 5,
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "created": "2026-11-14",
     "archived": false,
     "pinned": false
@@ -2104,7 +2104,7 @@
     ],
     "description": "Redash API client for Go that supports almost all APIs.",
     "stars": 13,
-    "updated": "2026-12-05",
+    "updated": "2026-12-11",
     "created": "2023-02-11",
     "archived": false,
     "pinned": true
@@ -2373,7 +2373,7 @@
     ],
     "description": "plsort is a tool that sorts YouTube playlist items in lexicographic order by title.",
     "stars": 0,
-    "updated": "2026-11-25",
+    "updated": "2026-12-11",
     "created": "2025-05-18",
     "archived": false,
     "pinned": false
@@ -3106,7 +3106,7 @@
     ],
     "description": "qrev is a SQL execution history management tool.",
     "stars": 8,
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "created": "2025-10-11",
     "archived": false,
     "pinned": false
@@ -3461,7 +3461,7 @@
     ],
     "description": "Cloudflare Workers app that turns Amazon product URLs into OGP-friendly links for X (Twitter) cards",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -3497,7 +3497,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3587,7 +3587,7 @@
     ],
     "description": "VSCode client for the pgls PostgreSQL language server.",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-05-05",
     "archived": false,
     "pinned": false
@@ -4807,7 +4807,7 @@
     ],
     "description": "Terraform provider for retrieving data from Google Sheets.",
     "stars": 0,
-    "updated": "2026-11-24",
+    "updated": "2026-12-11",
     "created": "2025-04-17",
     "archived": false,
     "pinned": false
@@ -4825,7 +4825,7 @@
     ],
     "description": "Terraform provider for AWS Lambda function concurrency configuration.",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2025-04-05",
     "archived": false,
     "pinned": false
@@ -5059,7 +5059,7 @@
     ],
     "description": "VS Code extension that renames Terraform resources via the tfrename CLI.",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -5149,7 +5149,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
