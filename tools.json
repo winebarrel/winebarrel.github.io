@@ -863,7 +863,7 @@
     ],
     "description": "rddbsh is a SQL-like interactive shell for Amazon DynamoDB, a Rust port of ddbsh.",
     "stars": 0,
-    "updated": "2026-12-05",
+    "updated": "2026-12-12",
     "created": "2026-11-23",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -2588,7 +2588,7 @@
     ],
     "description": "駅構内を 3D で見るビューア（池袋・新宿・渋谷・東京）。国土交通省の屋内地図オープンデータ・PLATEAU と OpenStreetMap を使用",
     "stars": 0,
-    "updated": "2026-12-06",
+    "updated": "2026-12-12",
     "created": "2026-12-06",
     "archived": false,
     "pinned": false
@@ -3461,7 +3461,7 @@
     ],
     "description": "Cloudflare Workers app that turns Amazon product URLs into OGP-friendly links for X (Twitter) cards",
     "stars": 0,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -4573,7 +4573,7 @@
     ],
     "description": "Terraform provider creating zip file for AWS Lambda.",
     "stars": 10,
-    "updated": "2026-12-07",
+    "updated": "2026-12-12",
     "created": "2024-02-03",
     "archived": false,
     "pinned": false
@@ -5005,7 +5005,7 @@
     ],
     "description": "Query values from Terraform configurations, including modules, as JSON.",
     "stars": 0,
-    "updated": "2026-12-05",
+    "updated": "2026-12-12",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -5059,7 +5059,7 @@
     ],
     "description": "VS Code extension that renames Terraform resources via the tfrename CLI.",
     "stars": 0,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -5149,7 +5149,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
