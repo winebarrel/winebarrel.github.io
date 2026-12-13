@@ -1339,7 +1339,7 @@
     ],
     "description": "ish binary-to-text encoder/decoder (sjis/jis7/jis8) in Go, usable as a CLI and a library",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-12",
     "created": "2026-12-09",
     "archived": false,
     "pinned": false
@@ -1535,7 +1535,7 @@
     ],
     "description": "A pure Go library and CLI for LHA (.lzh) archives: read and write, with -lh5-/-lh6-/-lh7- compression.",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-12",
     "created": "2026-12-09",
     "archived": false,
     "pinned": false
@@ -2104,7 +2104,7 @@
     ],
     "description": "Redash API client for Go that supports almost all APIs.",
     "stars": 13,
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "created": "2023-02-11",
     "archived": false,
     "pinned": true
@@ -2535,7 +2535,7 @@
     ],
     "description": "VS Code Extension that reopens the specified folder or parent folder.",
     "stars": 1,
-    "updated": "2026-12-06",
+    "updated": "2026-12-13",
     "created": "2023-03-18",
     "archived": false,
     "pinned": false
@@ -2927,7 +2927,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1120,
-    "updated": "2026-12-07",
+    "updated": "2026-12-13",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -3320,6 +3320,24 @@
     "stars": 1,
     "updated": "2021-06-29",
     "created": "2021-01-06",
+    "archived": false,
+    "pinned": false
+  },
+  {
+    "name": "munagi",
+    "url": "https://github.com/winebarrel/munagi",
+    "categories": [
+      "MySQL"
+    ],
+    "language": "Ruby",
+    "languages": [
+      "Ruby",
+      "C"
+    ],
+    "description": "munagi is a Ridgepole-style schema management tool for PostgreSQL and MySQL that applies a Rails schema DSL Schemafile, compiled to a native binary with Spinel.",
+    "stars": 0,
+    "updated": "2026-12-13",
+    "created": "2026-12-13",
     "archived": false,
     "pinned": false
   },
@@ -5005,7 +5023,7 @@
     ],
     "description": "Query values from Terraform configurations, including modules, as JSON.",
     "stars": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -5149,7 +5167,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
