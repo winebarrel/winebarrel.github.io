@@ -81,13 +81,13 @@ header { padding-top: 3rem; padding-bottom: 1rem; }
   height: 14px;
   fill: currentColor;
 }
-.neko-toggle {
+.option-toggle {
   padding: 0;
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
 }
-.neko-toggle.active {
+.option-toggle.active {
   border-color: var(--accent);
   background: color-mix(in srgb, var(--accent) 16%, var(--card-bg));
 }
@@ -720,8 +720,8 @@ footer {
 
 .loading { color: var(--muted); }
 
-/* credit link shown while the easter-egg cat is on */
-.neko-credit {
+/* credit link shown while the easter-egg options are on */
+.option-credit {
   position: fixed;
   right: .75rem;
   bottom: .75rem;
@@ -735,7 +735,7 @@ footer {
   font-size: .72rem;
   line-height: 1.4;
 }
-.neko-credit:hover {
+.option-credit:hover {
   color: var(--accent);
   border-color: var(--accent);
 }
