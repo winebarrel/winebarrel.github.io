@@ -863,7 +863,7 @@
     ],
     "description": "rddbsh is a SQL-like interactive shell for Amazon DynamoDB, a Rust port of ddbsh.",
     "stars": 0,
-    "updated": "2026-12-12",
+    "updated": "2026-12-15",
     "created": "2026-11-23",
     "archived": false,
     "pinned": false
@@ -3479,7 +3479,7 @@
     ],
     "description": "Cloudflare Workers app that turns Amazon product URLs into OGP-friendly links for X (Twitter) cards",
     "stars": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -5185,7 +5185,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
