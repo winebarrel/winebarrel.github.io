@@ -65,6 +65,13 @@
       <button type="button" class="sort-btn" data-sort="oldest">Oldest</button>
       <button type="button" class="sort-btn" data-sort="stars">Stars</button>
     </div>
+    <div class="period" role="group" aria-label="filter by creation month">
+      <span class="period-label">Created</span>
+      <input type="month" id="period-from" aria-label="created from (month)">
+      <span class="period-sep">–</span>
+      <input type="month" id="period-to" aria-label="created to (month)">
+      <button type="button" id="period-clear" class="period-clear" aria-label="Clear period" hidden>×</button>
+    </div>
     <label class="toggle" title="Archived repositories are hidden by default">
       <input type="checkbox" id="hide-archived" checked> Hide archived
     </label>
@@ -187,7 +194,10 @@
     langs: new Set(),
     sort: 'newest',
     archived: false, // include archived repos? off by default
+    from: '', // YYYY-MM, inclusive, on `created`
+    to: '',   // YYYY-MM, inclusive, on `created`
   };
+  const isYM = v => /^\d{4}-(0[1-9]|1[0-2])$/.test(v || '');
 
   // hydrate from URL hash
   const params = new URLSearchParams(location.hash.slice(1));
@@ -196,6 +206,9 @@
   if (params.get('lang')) params.get('lang').split(',').filter(Boolean).forEach(l => state.langs.add(l));
   if (['category', 'newest', 'oldest', 'stars'].includes(params.get('sort'))) state.sort = params.get('sort');
   if (params.get('archived') === '1') state.archived = true;
+  if (isYM(params.get('from'))) state.from = params.get('from');
+  if (isYM(params.get('to'))) state.to = params.get('to');
+  if (state.from && state.to && state.from > state.to) [state.from, state.to] = [state.to, state.from];
 
   // everything the current archived setting allows — the baseline the counts,
   // the chart range and the "n / m" tally are measured against
@@ -203,6 +216,25 @@
 
   const hideArchived = document.getElementById('hide-archived');
   hideArchived.checked = !state.archived;
+
+  const periodFrom = document.getElementById('period-from');
+  const periodTo = document.getElementById('period-to');
+  const periodClear = document.getElementById('period-clear');
+  // bound the pickers to the catalog's actual span
+  const createdMonths = tools.map(t => (t.created || '').slice(0, 7)).filter(isYM).sort();
+  const spanMin = createdMonths[0] || '';
+  const spanMax = createdMonths[createdMonths.length - 1] || '';
+  const syncPeriodInputs = () => {
+    periodFrom.value = state.from;
+    periodTo.value = state.to;
+    // keep the pickers inside the catalog span and off an inverted range
+    periodFrom.min = spanMin;
+    periodFrom.max = state.to || spanMax;
+    periodTo.min = state.from || spanMin;
+    periodTo.max = spanMax;
+    periodClear.hidden = !state.from && !state.to;
+  };
+  syncPeriodInputs();
 
   const search = document.getElementById('search');
   const searchClear = document.getElementById('search-clear');
@@ -318,7 +350,8 @@
       const m = buckets.get(ym);
       m.set(l, (m.get(l) || 0) + 1);
     }
-    // full range from earliest to latest tool overall (not just filtered)
+    // full range from earliest to latest tool overall (not just filtered),
+    // narrowed to the selected period when one is set
     let minYM = null, maxYM = null;
     for (const t of baseTools()) {
       const ym = (t.created || '').slice(0, 7);
@@ -326,6 +359,9 @@
       if (!minYM || ym < minYM) minYM = ym;
       if (!maxYM || ym > maxYM) maxYM = ym;
     }
+    if (state.from) minYM = state.from;
+    if (state.to) maxYM = state.to;
+    if (minYM && maxYM && minYM > maxYM) [minYM, maxYM] = [maxYM, minYM];
     if (!minYM) { svgEl.innerHTML = ''; return; }
     const months = [];
     let [y, m] = minYM.split('-').map(Number);
@@ -341,7 +377,13 @@
     const plotW = W - PAD_L - PAD_R;
     const plotH = H - PAD_T - PAD_B;
     const barGap = 1;
-    const barW = (plotW - barGap * (months.length - 1)) / months.length;
+    // every month gets an equal slot across the full plot width; the bar is
+    // capped in width and centred in its slot, so a short period spreads its
+    // bars evenly instead of stretching them into slabs
+    const BAR_MAX_W = 32;
+    const slotW = plotW / months.length;
+    const barW = Math.min(BAR_MAX_W, slotW - barGap);
+    const barXAt = i => PAD_L + i * slotW + (slotW - barW) / 2;
 
     let maxTotal = 0;
     for (const m of months) {
@@ -376,7 +418,7 @@
       const ym = months[i];
       const b = buckets.get(ym);
       if (!b) continue;
-      const x = PAD_L + i * (barW + barGap);
+      const x = barXAt(i);
       let cum = 0;
       for (const lang of langOrder) {
         const n = b.get(lang) || 0;
@@ -389,7 +431,19 @@
         cum += n;
       }
     }
-    // x-axis year ticks (Jan of each year + last year)
+    // x-axis ticks: a short range (up to two years) labels every month,
+    // with the year spelled out on the first bar and on each January
+    if (months.length <= 24) {
+      for (let i = 0; i < months.length; i++) {
+        const ym = months[i];
+        const label = (i === 0 || ym.endsWith('-01')) ? ym : ym.slice(5);
+        const x = barXAt(i) + barW / 2;
+        parts.push(`<text x="${x.toFixed(2)}" y="${H - PAD_B + 14}" text-anchor="middle">${label}</text>`);
+      }
+      svgEl.innerHTML = parts.join('');
+      return;
+    }
+    // otherwise year ticks (Jan of each year + the first year)
     const yearsSeen = new Set();
     for (let i = 0; i < months.length; i++) {
       const ym = months[i];
@@ -397,7 +451,7 @@
       if (ym.endsWith('-01') || i === 0) {
         if (yearsSeen.has(yr)) continue;
         yearsSeen.add(yr);
-        const x = PAD_L + i * (barW + barGap) + barW / 2;
+        const x = barXAt(i) + barW / 2;
         parts.push(`<text x="${x.toFixed(2)}" y="${H - PAD_B + 14}" text-anchor="middle">${yr}</text>`);
       }
     }
@@ -412,6 +466,8 @@
     if (state.langs.size) p.set('lang', [...state.langs].join(','));
     if (state.sort !== 'newest') p.set('sort', state.sort);
     if (state.archived) p.set('archived', '1');
+    if (state.from) p.set('from', state.from);
+    if (state.to) p.set('to', state.to);
     const s = p.toString();
     history.replaceState(null, '', s ? '#' + s : location.pathname);
   }
@@ -429,6 +485,12 @@
     if (!state.archived && t.archived) return false;
     if (state.cats.size && !t.categories.some(c => state.cats.has(c))) return false;
     if (state.langs.size && !state.langs.has(t.language)) return false;
+    if (state.from || state.to) {
+      const ym = (t.created || '').slice(0, 7);
+      if (!ym) return false;
+      if (state.from && ym < state.from) return false;
+      if (state.to && ym > state.to) return false;
+    }
     if (state.q) {
       const q = state.q.toLowerCase();
       const hay = `${t.name} ${t.description || ''} ${t.categories.join(' ')} ${t.language || ''}`.toLowerCase();
@@ -610,6 +672,25 @@
     syncHash();
     render();
   });
+  function onPeriodChange() {
+    state.from = isYM(periodFrom.value) ? periodFrom.value : '';
+    state.to = isYM(periodTo.value) ? periodTo.value : '';
+    if (state.from && state.to && state.from > state.to) {
+      [state.from, state.to] = [state.to, state.from];
+    }
+    syncPeriodInputs();
+    syncHash();
+    render();
+  }
+  periodFrom.addEventListener('change', onPeriodChange);
+  periodTo.addEventListener('change', onPeriodChange);
+  periodClear.addEventListener('click', () => {
+    state.from = state.to = '';
+    syncPeriodInputs();
+    syncHash();
+    render();
+  });
+
   hideArchived.addEventListener('change', () => {
     state.archived = !hideArchived.checked;
     syncHash();
