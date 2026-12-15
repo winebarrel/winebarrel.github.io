@@ -4813,6 +4813,24 @@
     "pinned": false
   },
   {
+    "name": "terraform-provider-alb",
+    "url": "https://github.com/winebarrel/terraform-provider-alb",
+    "categories": [
+      "Terraform"
+    ],
+    "language": "Go",
+    "languages": [
+      "Go",
+      "Shell"
+    ],
+    "description": "Terraform provider for ALB listener rules with OIDC authentication, without storing the client secret in the state.",
+    "stars": 0,
+    "updated": "2026-12-15",
+    "created": "2026-12-15",
+    "archived": false,
+    "pinned": false
+  },
+  {
     "name": "terraform-provider-googlesheets",
     "url": "https://github.com/winebarrel/terraform-provider-googlesheets",
     "categories": [
