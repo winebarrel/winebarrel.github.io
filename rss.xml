@@ -6,7 +6,15 @@
 <description>Tools and libraries by @winebarrel, @ridgepole, and @quetarohq.</description>
 <language>en</language>
 <atom:link href="https://winebarrel.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 18:02:28 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:02:10 GMT</lastBuildDate>
+<item>
+  <title>tfsted</title>
+  <link>https://github.com/winebarrel/tfsted</link>
+  <guid isPermaLink="true">https://github.com/winebarrel/tfsted</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+  <description>Edit resource attributes in a local tfstate file, such as those left null by terraform import.</description>
+  <category>Terraform</category>
+</item>
 <item>
   <title>terraform-provider-alb</title>
   <link>https://github.com/winebarrel/terraform-provider-alb</link>
@@ -397,14 +405,6 @@
   <guid isPermaLink="true">https://github.com/winebarrel/tflat</guid>
   <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
   <description>Flatten Terraform modules into the parent with moved blocks for state migration.</description>
-  <category>Terraform</category>
-</item>
-<item>
-  <title>tflocalexpand</title>
-  <link>https://github.com/winebarrel/tflocalexpand</link>
-  <guid isPermaLink="true">https://github.com/winebarrel/tflocalexpand</guid>
-  <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
-  <description>tflocalexpand is a tool to expand Terraform locals references into their underlying expressions.</description>
   <category>Terraform</category>
 </item>
 </channel>
