@@ -6,7 +6,15 @@
 <description>Tools and libraries by @winebarrel, @ridgepole, and @quetarohq.</description>
 <language>en</language>
 <atom:link href="https://winebarrel.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 18:02:10 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:01:38 GMT</lastBuildDate>
+<item>
+  <title>trailscraper-rs</title>
+  <link>https://github.com/winebarrel/trailscraper-rs</link>
+  <guid isPermaLink="true">https://github.com/winebarrel/trailscraper-rs</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <description>A command-line tool to get valuable information out of AWS CloudTrail and generate IAM policies, a Rust port of trailscraper.</description>
+  <category>AWS</category>
+</item>
 <item>
   <title>tfsted</title>
   <link>https://github.com/winebarrel/tfsted</link>
@@ -397,14 +405,6 @@
   <guid isPermaLink="true">https://github.com/winebarrel/tfrename</guid>
   <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
   <description>Rename Terraform resources, data sources, modules, variables, outputs, and locals across .tf files</description>
-  <category>Terraform</category>
-</item>
-<item>
-  <title>tflat</title>
-  <link>https://github.com/winebarrel/tflat</link>
-  <guid isPermaLink="true">https://github.com/winebarrel/tflat</guid>
-  <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
-  <description>Flatten Terraform modules into the parent with moved blocks for state migration.</description>
   <category>Terraform</category>
 </item>
 </channel>
