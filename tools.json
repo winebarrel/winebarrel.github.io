@@ -65,7 +65,7 @@
     ],
     "description": "Cron expression parser for Amazon EventBridge.",
     "stars": 40,
-    "updated": "2026-12-08",
+    "updated": "2026-12-19",
     "created": "2022-10-16",
     "archived": false,
     "pinned": true
@@ -420,7 +420,7 @@
     ],
     "description": "A tool to get temporary credentials from AWS SSO.",
     "stars": 3,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2022-05-29",
     "archived": false,
     "pinned": false
@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -491,7 +491,7 @@
     ],
     "description": "Retrieves a list of all email addresses that are on the suppression list for Amazon SES.",
     "stars": 2,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2024-01-05",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -687,7 +687,7 @@
     ],
     "description": "Get a web identity token (JWT) from AWS STS GetWebIdentityToken",
     "stars": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2026-08-03",
     "archived": false,
     "pinned": false
@@ -723,7 +723,7 @@
     ],
     "description": "Sign in to AWS IAM Identity Center from a machine with no browser, using the OAuth 2.0 device authorization grant",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-09-08",
     "archived": false,
     "pinned": false
@@ -759,7 +759,7 @@
     ],
     "description": "def2env is a tool that extracts environment variables from ECS task definitions and executes commands.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2025-07-17",
     "archived": false,
     "pinned": false
@@ -863,7 +863,7 @@
     ],
     "description": "rddbsh is a SQL-like interactive shell for Amazon DynamoDB, a Rust port of ddbsh.",
     "stars": 0,
-    "updated": "2026-12-15",
+    "updated": "2026-12-19",
     "created": "2026-11-23",
     "archived": false,
     "pinned": false
@@ -881,7 +881,7 @@
     ],
     "description": "rdslog is a tool to download RDS logs using the DownloadCompleteDBLogFile API.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2025-04-14",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -971,7 +971,7 @@
     ],
     "description": "Unit test AWS Step Functions state machines locally in Go: run ASL definitions (JSONPath and JSONata, distributed Map) with mocked service calls",
     "stars": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -989,7 +989,7 @@
     ],
     "description": "Run a command against a different AWS IAM Identity Center permission set, without editing ~/.aws/config",
     "stars": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2026-09-01",
     "archived": false,
     "pinned": false
@@ -1059,7 +1059,7 @@
     ],
     "description": "Share a terminal session with an AI agent over MCP: ssh logins, serial consoles and more",
     "stars": 1,
-    "updated": "2026-12-10",
+    "updated": "2026-12-19",
     "created": "2026-09-26",
     "archived": false,
     "pinned": false
@@ -1113,7 +1113,7 @@
     ],
     "description": "Digest authentication proxy that stores authentication information in a cookie.",
     "stars": 0,
-    "updated": "2026-11-09",
+    "updated": "2026-12-19",
     "created": "2025-12-27",
     "archived": false,
     "pinned": false
@@ -1131,7 +1131,7 @@
     ],
     "description": "Simple HTTP proxy with Google Oauth2 access token verification.",
     "stars": 0,
-    "updated": "2026-12-15",
+    "updated": "2026-12-19",
     "created": "2025-08-31",
     "archived": false,
     "pinned": false
@@ -1166,7 +1166,7 @@
     ],
     "description": "Simple HTTP proxy with Auth key.",
     "stars": 0,
-    "updated": "2026-12-15",
+    "updated": "2026-12-19",
     "created": "2025-09-01",
     "archived": false,
     "pinned": false
@@ -1304,7 +1304,7 @@
     ],
     "description": "Activate and deactivate your Azure PIM assignments from the command line",
     "stars": 2,
-    "updated": "2026-11-03",
+    "updated": "2026-12-19",
     "created": "2026-08-31",
     "archived": false,
     "pinned": false
@@ -1339,7 +1339,7 @@
     ],
     "description": "CLI to get airtable records.",
     "stars": 1,
-    "updated": "2026-12-09",
+    "updated": "2026-12-19",
     "created": "2023-08-18",
     "archived": false,
     "pinned": false
@@ -1767,7 +1767,7 @@
     ],
     "description": "go get github.com/winebarrel/conds",
     "stars": 0,
-    "updated": "2026-08-19",
+    "updated": "2026-12-19",
     "created": "2026-01-24",
     "archived": false,
     "pinned": false
@@ -1820,7 +1820,7 @@
     ],
     "description": "Wrapper command for docker-credential-ecr-login to add environment variables.",
     "stars": 0,
-    "updated": "2026-12-09",
+    "updated": "2026-12-19",
     "created": "2023-03-04",
     "archived": false,
     "pinned": false
@@ -1908,7 +1908,7 @@
     ],
     "description": "lastcmt is a CLI that comments on a pull request and minimizes previous comments.",
     "stars": 4,
-    "updated": "2026-11-17",
+    "updated": "2026-12-19",
     "created": "2025-11-08",
     "archived": false,
     "pinned": false
@@ -2354,7 +2354,7 @@
     ],
     "description": "A library to replace string placeholders with environment variables.",
     "stars": 0,
-    "updated": "2026-08-19",
+    "updated": "2026-12-19",
     "created": "2025-06-10",
     "archived": false,
     "pinned": false
@@ -2372,7 +2372,7 @@
     ],
     "description": "jsonast is a library that parses JSON and converts it to AST.",
     "stars": 0,
-    "updated": "2026-08-19",
+    "updated": "2026-12-19",
     "created": "2026-01-03",
     "archived": false,
     "pinned": false
@@ -2390,7 +2390,7 @@
     ],
     "description": "plsort is a tool that sorts YouTube playlist items in lexicographic order by title.",
     "stars": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-19",
     "created": "2025-05-18",
     "archived": false,
     "pinned": false
@@ -2444,7 +2444,7 @@
     ],
     "description": "sglob is a small globbing library for string.",
     "stars": 0,
-    "updated": "2026-08-19",
+    "updated": "2026-12-19",
     "created": "2025-09-06",
     "archived": false,
     "pinned": false
@@ -2836,7 +2836,7 @@
     ],
     "description": "A tool that shows a breakdown of Datadog costs in a table.",
     "stars": 13,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2023-06-03",
     "archived": false,
     "pinned": false
@@ -2890,7 +2890,7 @@
     ],
     "description": "A tool that shows a breakdown of Datadog usages in a table.",
     "stars": 1,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2023-12-19",
     "archived": false,
     "pinned": false
@@ -3123,7 +3123,7 @@
     ],
     "description": "qrev is a SQL execution history management tool.",
     "stars": 8,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2025-10-11",
     "archived": false,
     "pinned": false
@@ -3212,7 +3212,7 @@
     ],
     "description": "Declarative schema management for MySQL.",
     "stars": 3,
-    "updated": "2026-12-10",
+    "updated": "2026-12-19",
     "created": "2026-05-02",
     "archived": false,
     "pinned": false
@@ -3532,7 +3532,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3586,7 +3586,7 @@
     ],
     "description": "A PostgreSQL language server. Provides completion, hover, and diagnostics for SQL — both inside .sql files and inside SQL string literals embedded in .go source.",
     "stars": 1,
-    "updated": "2026-12-05",
+    "updated": "2026-12-19",
     "created": "2026-05-05",
     "archived": false,
     "pinned": false
@@ -3640,7 +3640,7 @@
     ],
     "description": "PostgreSQL wire protocol stub for tests: expect statements, or record a real server and replay it in CI",
     "stars": 0,
-    "updated": "2026-11-20",
+    "updated": "2026-12-19",
     "created": "2026-10-10",
     "archived": false,
     "pinned": false
@@ -3676,7 +3676,7 @@
     ],
     "description": "psqlfmt is a PostgreSQL SQL formatter.",
     "stars": 0,
-    "updated": "2026-11-21",
+    "updated": "2026-12-19",
     "created": "2026-04-14",
     "archived": false,
     "pinned": false
@@ -4590,7 +4590,7 @@
     ],
     "description": "Terraform provider for Redash.",
     "stars": 11,
-    "updated": "2026-12-08",
+    "updated": "2026-12-19",
     "created": "2023-04-25",
     "archived": false,
     "pinned": false
@@ -4608,7 +4608,7 @@
     ],
     "description": "Terraform provider creating zip file for AWS Lambda.",
     "stars": 10,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2024-02-03",
     "archived": false,
     "pinned": false
@@ -4626,7 +4626,7 @@
     ],
     "description": "Terraform provider with user-defined functions that validate an IAM policy document",
     "stars": 7,
-    "updated": "2026-11-09",
+    "updated": "2026-12-19",
     "created": "2026-05-18",
     "archived": false,
     "pinned": false
@@ -4680,7 +4680,7 @@
     ],
     "description": "Terraform functions that build AWS ARNs, one per AWS resource type",
     "stars": 1,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-09-21",
     "archived": false,
     "pinned": false
@@ -4698,7 +4698,7 @@
     ],
     "description": "Terraform provider for Firebase Remote Config.",
     "stars": 1,
-    "updated": "2026-11-17",
+    "updated": "2026-12-19",
     "created": "2025-07-09",
     "archived": false,
     "pinned": false
@@ -4734,7 +4734,7 @@
     ],
     "description": "Terraform provider for 1Password CLI.",
     "stars": 1,
-    "updated": "2026-12-08",
+    "updated": "2026-12-19",
     "created": "2023-08-20",
     "archived": false,
     "pinned": false
@@ -4752,7 +4752,7 @@
     ],
     "description": "It is a provider to get the amount of memory for each instance class of RDS.",
     "stars": 1,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2022-07-16",
     "archived": false,
     "pinned": false
@@ -4788,7 +4788,7 @@
     ],
     "description": "Terraform plan output formatter to reduce noise",
     "stars": 1,
-    "updated": "2026-12-09",
+    "updated": "2026-12-19",
     "created": "2026-05-24",
     "archived": false,
     "pinned": false
@@ -4806,7 +4806,7 @@
     ],
     "description": "Validate the structure of Atlantis configuration files",
     "stars": 0,
-    "updated": "2026-11-22",
+    "updated": "2026-12-19",
     "created": "2026-08-10",
     "archived": false,
     "pinned": false
@@ -4824,7 +4824,7 @@
     ],
     "description": "Convert Terraform aws_iam_policy_document data sources to inline jsonencode() expressions",
     "stars": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-05-20",
     "archived": false,
     "pinned": false
@@ -4860,7 +4860,7 @@
     ],
     "description": "Terraform provider for retrieving data from Google Sheets.",
     "stars": 0,
-    "updated": "2026-12-15",
+    "updated": "2026-12-19",
     "created": "2025-04-17",
     "archived": false,
     "pinned": false
@@ -4878,7 +4878,7 @@
     ],
     "description": "Terraform provider for AWS Lambda function concurrency configuration.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2025-04-05",
     "archived": false,
     "pinned": false
@@ -4896,7 +4896,7 @@
     ],
     "description": "Terraform provider for multi-pattern string replacement",
     "stars": 0,
-    "updated": "2026-09-10",
+    "updated": "2026-12-19",
     "created": "2025-07-12",
     "archived": false,
     "pinned": false
@@ -4914,7 +4914,7 @@
     ],
     "description": "Terraform provider for managing PostgreSQL role/database configuration parameters (ALTER ROLE/DATABASE ... SET), e.g. per-role pgaudit.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-08-14",
     "archived": false,
     "pinned": false
@@ -4986,7 +4986,7 @@
     ],
     "description": "Terraform data source that reads static values from the .tf files of another directory, without using its state",
     "stars": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-11-03",
     "archived": false,
     "pinned": false
@@ -5004,7 +5004,7 @@
     ],
     "description": "tfdsprune is a tool to remove unused Terraform data source definitions.",
     "stars": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-05-27",
     "archived": false,
     "pinned": false
@@ -5040,7 +5040,7 @@
     ],
     "description": "Flatten Terraform modules into the parent with moved blocks for state migration.",
     "stars": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "created": "2026-05-22",
     "archived": false,
     "pinned": false
@@ -5058,7 +5058,7 @@
     ],
     "description": "Query values from Terraform configurations, including modules, as JSON.",
     "stars": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -5094,7 +5094,7 @@
     ],
     "description": "Edit resource attributes in a local tfstate file, such as those left null by terraform import.",
     "stars": 0,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "created": "2026-12-16",
     "archived": false,
     "pinned": false
@@ -5112,7 +5112,7 @@
     ],
     "description": "tfunfold is a tool to expand Terraform for_each / count into individual resources or modules with moved blocks.",
     "stars": 0,
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "created": "2026-06-16",
     "archived": false,
     "pinned": false
@@ -5166,7 +5166,7 @@
     ],
     "description": "A generic, thread-safe ordered map for Go that preserves insertion order using container/list.",
     "stars": 0,
-    "updated": "2026-10-25",
+    "updated": "2026-12-19",
     "created": "2026-02-28",
     "archived": false,
     "pinned": false
