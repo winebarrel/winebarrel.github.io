@@ -545,7 +545,7 @@
     ],
     "description": "Real-time, tail -f-style viewer for Amazon CloudWatch Logs, rendered in a browser terminal (Live Tail + WebSocket fan-out)",
     "stars": 1,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "created": "2026-07-27",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -1696,7 +1696,7 @@
     ],
     "description": "hazel is a declarative schema management tool for SQLite with a Terraform-like plan/apply workflow.",
     "stars": 5,
-    "updated": "2026-12-11",
+    "updated": "2026-12-24",
     "created": "2026-11-14",
     "archived": false,
     "pinned": false
@@ -1961,7 +1961,7 @@
     ],
     "description": "A chrome extension that adds a link to an issue to the title of GitHub Actions.",
     "stars": 2,
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "created": "2023-03-11",
     "archived": false,
     "pinned": false
@@ -2605,7 +2605,7 @@
     ],
     "description": "駅構内を 3D で見るビューア（池袋・新宿・渋谷・東京）。国土交通省の屋内地図オープンデータ・PLATEAU と OpenStreetMap を使用",
     "stars": 0,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "created": "2026-12-06",
     "archived": false,
     "pinned": false
@@ -3123,7 +3123,7 @@
     ],
     "description": "qrev is a SQL execution history management tool.",
     "stars": 8,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "created": "2025-10-11",
     "archived": false,
     "pinned": false
@@ -3212,7 +3212,7 @@
     ],
     "description": "Declarative schema management for MySQL.",
     "stars": 3,
-    "updated": "2026-12-19",
+    "updated": "2026-12-23",
     "created": "2026-05-02",
     "archived": false,
     "pinned": false
@@ -3532,7 +3532,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3586,7 +3586,7 @@
     ],
     "description": "A PostgreSQL language server. Provides completion, hover, and diagnostics for SQL — both inside .sql files and inside SQL string literals embedded in .go source.",
     "stars": 1,
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "created": "2026-05-05",
     "archived": false,
     "pinned": false
@@ -4622,11 +4622,11 @@
     "language": "Go",
     "languages": [
       "Go",
-      "Makefile"
+      "Shell"
     ],
     "description": "Terraform provider with user-defined functions that validate an IAM policy document",
     "stars": 7,
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "created": "2026-05-18",
     "archived": false,
     "pinned": false
