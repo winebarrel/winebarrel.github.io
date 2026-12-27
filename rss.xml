@@ -6,7 +6,15 @@
 <description>Tools and libraries by @winebarrel, @ridgepole, and @quetarohq.</description>
 <language>en</language>
 <atom:link href="https://winebarrel.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 18:01:52 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:01:53 GMT</lastBuildDate>
+<item>
+  <title>uc-atlas</title>
+  <link>https://github.com/winebarrel/uc-atlas</link>
+  <guid isPermaLink="true">https://github.com/winebarrel/uc-atlas</guid>
+  <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+  <description>宇宙世紀のサイドや要塞の位置を年月ごとに見る、非公式の宇宙地図</description>
+  <category>JS / TS</category>
+</item>
 <item>
   <title>trailscraper-rs</title>
   <link>https://github.com/winebarrel/trailscraper-rs</link>
@@ -397,14 +405,6 @@
   <guid isPermaLink="true">https://github.com/winebarrel/tfquiet</guid>
   <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
   <description>Terraform plan output formatter to reduce noise</description>
-  <category>Terraform</category>
-</item>
-<item>
-  <title>tfrename</title>
-  <link>https://github.com/winebarrel/tfrename</link>
-  <guid isPermaLink="true">https://github.com/winebarrel/tfrename</guid>
-  <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
-  <description>Rename Terraform resources, data sources, modules, variables, outputs, and locals across .tf files</description>
   <category>Terraform</category>
 </item>
 </channel>

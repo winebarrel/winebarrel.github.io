@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -1660,7 +1660,7 @@
     ],
     "description": "kodama is a DNS server that returns any private IP address.",
     "stars": 1,
-    "updated": "2026-11-09",
+    "updated": "2026-12-27",
     "created": "2025-12-13",
     "archived": false,
     "pinned": false
@@ -2121,7 +2121,7 @@
     ],
     "description": "Redash API client for Go that supports almost all APIs.",
     "stars": 13,
-    "updated": "2026-12-22",
+    "updated": "2026-12-26",
     "created": "2023-02-11",
     "archived": false,
     "pinned": true
@@ -2552,7 +2552,7 @@
     ],
     "description": "VS Code Extension that reopens the specified folder or parent folder.",
     "stars": 1,
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "created": "2023-03-18",
     "archived": false,
     "pinned": false
@@ -2625,6 +2625,24 @@
     "stars": 0,
     "updated": "2022-06-05",
     "created": "2011-03-04",
+    "archived": false,
+    "pinned": false
+  },
+  {
+    "name": "uc-atlas",
+    "url": "https://github.com/winebarrel/uc-atlas",
+    "categories": [
+      "JS / TS"
+    ],
+    "language": "TypeScript",
+    "languages": [
+      "TypeScript",
+      "CSS"
+    ],
+    "description": "宇宙世紀のサイドや要塞の位置を年月ごとに見る、非公式の宇宙地図",
+    "stars": 0,
+    "updated": "2026-12-27",
+    "created": "2026-12-27",
     "archived": false,
     "pinned": false
   },
@@ -2944,7 +2962,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1118,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -3159,7 +3177,7 @@
     ],
     "description": "qb is a MySQL benchmarking tool using TPC-B(same as pgbench).",
     "stars": 6,
-    "updated": "2026-11-27",
+    "updated": "2026-12-27",
     "created": "2022-05-08",
     "archived": false,
     "pinned": false
@@ -3532,7 +3550,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3640,7 +3658,7 @@
     ],
     "description": "PostgreSQL wire protocol stub for tests: expect statements, or record a real server and replay it in CI",
     "stars": 0,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "created": "2026-10-10",
     "archived": false,
     "pinned": false
@@ -4608,7 +4626,7 @@
     ],
     "description": "Terraform provider creating zip file for AWS Lambda.",
     "stars": 10,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "created": "2024-02-03",
     "archived": false,
     "pinned": false
@@ -4914,7 +4932,7 @@
     ],
     "description": "Terraform provider for managing PostgreSQL role/database configuration parameters (ALTER ROLE/DATABASE ... SET), e.g. per-role pgaudit.",
     "stars": 0,
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "created": "2026-08-14",
     "archived": false,
     "pinned": false
@@ -5022,7 +5040,7 @@
     ],
     "description": "A tool to convert heredoc JSON in Terraform files into jsonencode({...})",
     "stars": 0,
-    "updated": "2026-11-02",
+    "updated": "2026-12-27",
     "created": "2026-06-21",
     "archived": false,
     "pinned": false
@@ -5058,7 +5076,7 @@
     ],
     "description": "Query values from Terraform configurations, including modules, as JSON.",
     "stars": 0,
-    "updated": "2026-12-19",
+    "updated": "2026-12-26",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -5244,6 +5262,23 @@
     "pinned": false
   },
   {
+    "name": "Neco",
+    "url": "https://github.com/winebarrel/Neco",
+    "categories": [
+      "macOS / iOS"
+    ],
+    "language": "Swift",
+    "languages": [
+      "Swift"
+    ],
+    "description": "An oneko / xneko-style desktop pet: a cat that chases your mouse cursor, for macOS.",
+    "stars": 14,
+    "updated": "2026-12-27",
+    "created": "2026-07-11",
+    "archived": false,
+    "pinned": true
+  },
+  {
     "name": "PagerCall",
     "url": "https://github.com/winebarrel/PagerCall",
     "categories": [
@@ -5258,23 +5293,6 @@
     "stars": 10,
     "updated": "2026-10-07",
     "created": "2024-09-30",
-    "archived": false,
-    "pinned": true
-  },
-  {
-    "name": "Neco",
-    "url": "https://github.com/winebarrel/Neco",
-    "categories": [
-      "macOS / iOS"
-    ],
-    "language": "Swift",
-    "languages": [
-      "Swift"
-    ],
-    "description": "An oneko / xneko-style desktop pet: a cat that chases your mouse cursor, for macOS.",
-    "stars": 4,
-    "updated": "2026-07-12",
-    "created": "2026-07-11",
     "archived": false,
     "pinned": true
   },
