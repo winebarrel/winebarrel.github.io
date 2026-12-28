@@ -224,7 +224,7 @@
     ],
     "description": "A tool that retrieves AWS Secrets Manager secret values, sets them to environment variables, and executes commands.",
     "stars": 6,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2024-07-04",
     "archived": false,
     "pinned": false
@@ -420,7 +420,7 @@
     ],
     "description": "A tool to get temporary credentials from AWS SSO.",
     "stars": 3,
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "created": "2022-05-29",
     "archived": false,
     "pinned": false
@@ -456,7 +456,7 @@
     ],
     "description": "Wrapper for ecspresso that creates task definitions at run time.",
     "stars": 2,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2022-05-22",
     "archived": false,
     "pinned": false
@@ -509,7 +509,7 @@
     ],
     "description": "sqsf is a tool to receive AWS SQS messages like `tail -f`.",
     "stars": 2,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2022-09-19",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -723,7 +723,7 @@
     ],
     "description": "Sign in to AWS IAM Identity Center from a machine with no browser, using the OAuth 2.0 device authorization grant",
     "stars": 0,
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "created": "2026-09-08",
     "archived": false,
     "pinned": false
@@ -863,7 +863,7 @@
     ],
     "description": "rddbsh is a SQL-like interactive shell for Amazon DynamoDB, a Rust port of ddbsh.",
     "stars": 0,
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "created": "2026-11-23",
     "archived": false,
     "pinned": false
@@ -881,7 +881,7 @@
     ],
     "description": "rdslog is a tool to download RDS logs using the DownloadCompleteDBLogFile API.",
     "stars": 0,
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "created": "2025-04-14",
     "archived": false,
     "pinned": false
@@ -899,7 +899,7 @@
     ],
     "description": "Wait until an AWS IAM Identity Center permission set granted by PIM can be assumed",
     "stars": 0,
-    "updated": "2026-12-23",
+    "updated": "2026-12-28",
     "created": "2026-09-03",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -971,7 +971,7 @@
     ],
     "description": "Unit test AWS Step Functions state machines locally in Go: run ASL definitions (JSONPath and JSONata, distributed Map) with mocked service calls",
     "stars": 0,
-    "updated": "2026-12-19",
+    "updated": "2026-12-28",
     "created": "2026-11-18",
     "archived": false,
     "pinned": false
@@ -1007,7 +1007,7 @@
     ],
     "description": "ssowrap is a single binary tool that run a command using AWS SSO credentials.",
     "stars": 0,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2025-02-22",
     "archived": false,
     "pinned": false
@@ -1024,7 +1024,7 @@
     ],
     "description": "A command-line tool to get valuable information out of AWS CloudTrail and generate IAM policies, a Rust port of trailscraper.",
     "stars": 0,
-    "updated": "2026-12-17",
+    "updated": "2026-12-27",
     "created": "2026-12-17",
     "archived": false,
     "pinned": false
@@ -1184,7 +1184,7 @@
     ],
     "description": "Mask 1Password CLI password using ANSI color.",
     "stars": 0,
-    "updated": "2026-12-14",
+    "updated": "2026-12-28",
     "created": "2023-02-27",
     "archived": false,
     "pinned": false
@@ -1250,7 +1250,7 @@
     ],
     "description": "CLI for esa.io.",
     "stars": 18,
-    "updated": "2026-11-23",
+    "updated": "2026-12-28",
     "created": "2022-01-09",
     "archived": false,
     "pinned": false
@@ -1696,7 +1696,7 @@
     ],
     "description": "hazel is a declarative schema management tool for SQLite with a Terraform-like plan/apply workflow.",
     "stars": 5,
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "created": "2026-11-14",
     "archived": false,
     "pinned": false
@@ -1961,7 +1961,7 @@
     ],
     "description": "A chrome extension that adds a link to an issue to the title of GitHub Actions.",
     "stars": 2,
-    "updated": "2026-12-23",
+    "updated": "2026-12-28",
     "created": "2023-03-11",
     "archived": false,
     "pinned": false
@@ -1996,7 +1996,7 @@
     ],
     "description": "Hide comment checkbox for \"Finish your review\" on GitHub.",
     "stars": 1,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2024-02-11",
     "archived": false,
     "pinned": false
@@ -2552,7 +2552,7 @@
     ],
     "description": "VS Code Extension that reopens the specified folder or parent folder.",
     "stars": 1,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "created": "2023-03-18",
     "archived": false,
     "pinned": false
@@ -2570,7 +2570,7 @@
     ],
     "description": "VS Code extension to filter text by selected text.",
     "stars": 1,
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "created": "2024-01-14",
     "archived": false,
     "pinned": false
@@ -2962,7 +2962,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1118,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -3069,7 +3069,7 @@
     ],
     "description": "qube is a DB load testing tool.",
     "stars": 11,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2023-10-29",
     "archived": false,
     "pinned": true
@@ -3141,7 +3141,7 @@
     ],
     "description": "qrev is a SQL execution history management tool.",
     "stars": 8,
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "created": "2025-10-11",
     "archived": false,
     "pinned": false
@@ -3248,7 +3248,7 @@
     ],
     "description": "PING utility for databases (MySQL/PostgreSQL)",
     "stars": 2,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2024-11-18",
     "archived": false,
     "pinned": false
@@ -3550,7 +3550,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3640,7 +3640,7 @@
     ],
     "description": "VSCode client for the pgls PostgreSQL language server.",
     "stars": 0,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2026-05-05",
     "archived": false,
     "pinned": false
@@ -4626,7 +4626,7 @@
     ],
     "description": "Terraform provider creating zip file for AWS Lambda.",
     "stars": 10,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "created": "2024-02-03",
     "archived": false,
     "pinned": false
@@ -4662,7 +4662,7 @@
     ],
     "description": "Run terraform state show in VSCode.",
     "stars": 3,
-    "updated": "2026-12-20",
+    "updated": "2026-12-27",
     "created": "2023-12-17",
     "archived": false,
     "pinned": false
@@ -4698,7 +4698,7 @@
     ],
     "description": "Terraform functions that build AWS ARNs, one per AWS resource type",
     "stars": 1,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2026-09-21",
     "archived": false,
     "pinned": false
@@ -4734,7 +4734,7 @@
     ],
     "description": "Terraform provider for running one-shot commands.",
     "stars": 1,
-    "updated": "2026-11-23",
+    "updated": "2026-12-28",
     "created": "2024-09-21",
     "archived": false,
     "pinned": false
@@ -5094,7 +5094,7 @@
     ],
     "description": "Rename Terraform resources, data sources, modules, variables, outputs, and locals across .tf files",
     "stars": 0,
-    "updated": "2026-11-06",
+    "updated": "2026-12-28",
     "created": "2026-05-22",
     "archived": false,
     "pinned": false
@@ -5112,7 +5112,7 @@
     ],
     "description": "Edit resource attributes in a local tfstate file, such as those left null by terraform import.",
     "stars": 0,
-    "updated": "2026-12-23",
+    "updated": "2026-12-28",
     "created": "2026-12-16",
     "archived": false,
     "pinned": false
@@ -5148,7 +5148,7 @@
     ],
     "description": "VS Code extension that renames Terraform resources via the tfrename CLI.",
     "stars": 0,
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -5272,7 +5272,7 @@
       "Swift"
     ],
     "description": "An oneko / xneko-style desktop pet: a cat that chases your mouse cursor, for macOS.",
-    "stars": 14,
+    "stars": 15,
     "updated": "2026-12-27",
     "created": "2026-07-11",
     "archived": false,
