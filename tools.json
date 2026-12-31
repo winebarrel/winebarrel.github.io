@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -687,7 +687,7 @@
     ],
     "description": "Get a web identity token (JWT) from AWS STS GetWebIdentityToken",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-08-03",
     "archived": false,
     "pinned": false
@@ -723,7 +723,7 @@
     ],
     "description": "Sign in to AWS IAM Identity Center from a machine with no browser, using the OAuth 2.0 device authorization grant",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-09-08",
     "archived": false,
     "pinned": false
@@ -759,7 +759,7 @@
     ],
     "description": "def2env is a tool that extracts environment variables from ECS task definitions and executes commands.",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-31",
     "created": "2025-07-17",
     "archived": false,
     "pinned": false
@@ -881,7 +881,7 @@
     ],
     "description": "rdslog is a tool to download RDS logs using the DownloadCompleteDBLogFile API.",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2025-04-14",
     "archived": false,
     "pinned": false
@@ -917,7 +917,7 @@
     ],
     "description": "s3lock is a locking command using S3.",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-31",
     "created": "2026-02-07",
     "archived": false,
     "pinned": false
@@ -989,7 +989,7 @@
     ],
     "description": "Run a command against a different AWS IAM Identity Center permission set, without editing ~/.aws/config",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-31",
     "created": "2026-09-01",
     "archived": false,
     "pinned": false
@@ -1024,7 +1024,7 @@
     ],
     "description": "A command-line tool to get valuable information out of AWS CloudTrail and generate IAM policies, a Rust port of trailscraper.",
     "stars": 0,
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "created": "2026-12-17",
     "archived": false,
     "pinned": false
@@ -1660,7 +1660,7 @@
     ],
     "description": "kodama is a DNS server that returns any private IP address.",
     "stars": 1,
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "created": "2025-12-13",
     "archived": false,
     "pinned": false
@@ -2552,7 +2552,7 @@
     ],
     "description": "VS Code Extension that reopens the specified folder or parent folder.",
     "stars": 1,
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "created": "2023-03-18",
     "archived": false,
     "pinned": false
@@ -2605,7 +2605,7 @@
     ],
     "description": "駅構内を 3D で見るビューア（池袋・新宿・渋谷・東京）。国土交通省の屋内地図オープンデータ・PLATEAU と OpenStreetMap を使用",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-12-06",
     "archived": false,
     "pinned": false
@@ -2926,7 +2926,7 @@
     ],
     "description": "A multi-org proxy for the Datadog MCP server: mirrors every Datadog MCP tool and adds an org argument so a single client connection can target multiple Datadog organizations.",
     "stars": 0,
-    "updated": "2026-12-26",
+    "updated": "2026-12-30",
     "created": "2026-07-11",
     "archived": false,
     "pinned": false
@@ -2962,7 +2962,7 @@
     ],
     "description": "Ridgepole is a tool to manage DB schema.  It defines DB schema using Rails DSL, and updates DB schema according to DSL. (like Chef/Puppet)",
     "stars": 1118,
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "created": "2014-05-04",
     "archived": false,
     "pinned": false
@@ -3371,7 +3371,7 @@
     ],
     "description": "munagi is a Ridgepole-style schema management tool for PostgreSQL and MySQL that applies a Rails schema DSL Schemafile, compiled to a native binary with Spinel.",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "created": "2026-12-13",
     "archived": false,
     "pinned": false
@@ -3514,7 +3514,7 @@
     ],
     "description": "Cloudflare Workers app that turns Amazon product URLs into OGP-friendly links for X (Twitter) cards",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-05-30",
     "archived": false,
     "pinned": false
@@ -3550,7 +3550,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -3622,7 +3622,7 @@
     ],
     "description": "pgsandpit is a Go testing library that gives each test a PostgreSQL session wrapped in a transaction and rolls it back when the test ends.",
     "stars": 1,
-    "updated": "2026-12-26",
+    "updated": "2026-12-30",
     "created": "2026-11-07",
     "archived": false,
     "pinned": false
@@ -4662,7 +4662,7 @@
     ],
     "description": "Run terraform state show in VSCode.",
     "stars": 3,
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "created": "2023-12-17",
     "archived": false,
     "pinned": false
@@ -4770,7 +4770,7 @@
     ],
     "description": "It is a provider to get the amount of memory for each instance class of RDS.",
     "stars": 1,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2022-07-16",
     "archived": false,
     "pinned": false
@@ -4860,7 +4860,7 @@
     ],
     "description": "Terraform provider for ALB listener rules with OIDC authentication, without storing the client secret in the state.",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-12-15",
     "archived": false,
     "pinned": false
@@ -4896,7 +4896,7 @@
     ],
     "description": "Terraform provider for AWS Lambda function concurrency configuration.",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "created": "2025-04-05",
     "archived": false,
     "pinned": false
@@ -4932,7 +4932,7 @@
     ],
     "description": "Terraform provider for managing PostgreSQL role/database configuration parameters (ALTER ROLE/DATABASE ... SET), e.g. per-role pgaudit.",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-08-14",
     "archived": false,
     "pinned": false
@@ -5112,7 +5112,7 @@
     ],
     "description": "Edit resource attributes in a local tfstate file, such as those left null by terraform import.",
     "stars": 0,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "created": "2026-12-16",
     "archived": false,
     "pinned": false
@@ -5238,7 +5238,7 @@
     ],
     "description": "Cloudflare Workers app that turns RubyGems URLs into OGP-friendly links for X (Twitter) and Slack cards",
     "stars": 0,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "created": "2026-06-14",
     "archived": false,
     "pinned": false
