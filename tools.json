@@ -438,7 +438,7 @@
     ],
     "description": "apt-transport-s3-go is a Go port of apt-transport-s3.",
     "stars": 2,
-    "updated": "2026-12-30",
+    "updated": "2027-01-01",
     "created": "2022-02-23",
     "archived": false,
     "pinned": false
@@ -616,7 +616,7 @@
     ],
     "description": "Quetaro is a job queue system using SQS, Lambda and PostgreSQL.",
     "stars": 1,
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "created": "2022-12-08",
     "archived": false,
     "pinned": false
@@ -1427,7 +1427,7 @@
     ],
     "description": "A pure Ruby implementation of jq, compatible with jq 1.8. Usable as a library and as a command line tool.",
     "stars": 0,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "created": "2026-11-22",
     "archived": false,
     "pinned": false
@@ -3371,7 +3371,7 @@
     ],
     "description": "munagi is a Ridgepole-style schema management tool for PostgreSQL and MySQL that applies a Rails schema DSL Schemafile, compiled to a native binary with Spinel.",
     "stars": 0,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "created": "2026-12-13",
     "archived": false,
     "pinned": false
@@ -3550,7 +3550,7 @@
     ],
     "description": "pistachio is a declarative schema management tool for PostgreSQL with a Terraform-like plan/apply workflow.",
     "stars": 69,
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "created": "2026-02-21",
     "archived": false,
     "pinned": true
@@ -5272,7 +5272,7 @@
       "Swift"
     ],
     "description": "An oneko / xneko-style desktop pet: a cat that chases your mouse cursor, for macOS.",
-    "stars": 15,
+    "stars": 19,
     "updated": "2026-12-27",
     "created": "2026-07-11",
     "archived": false,
